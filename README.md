@@ -1,16 +1,46 @@
-## Hi there 👋
+# Howdy, I'm GentleTaco11 🧠
 
-<!--
-**GentleTaco11/GentleTaco11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · Learning in public
 
-Here are some ideas to get you started:
+I'm a backend engineer. Terminal dweller. Writing from Boston, MA, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off the clock
+
+- ⚡ I think naming things is the hard part.
+
+## What I'm up to
+
+- 📍 Around Boston, MA, USA
+- 🔨 Building a Rust rewrite of something
+- 📚 Learning C++ and Ruby
+
+## Things I build with
+
+- Rust
+- Python & PyTorch
+- Ruby
+- Lua
+- TypeScript & Node.js
+
+## Quick intro
+
+- 💬 Ask me about side projects
+- 🎯 Interested in open source and Python
+- 🔭 Currently building my dotfiles
+- 🌱 Learning Japanese and Lithuanian
+
+## Off-screen
+
+- Into tabletop RPGs and tennis
+- Weekends are for side projects and long walks
+
+## On my radar
+
+- open source
+- Python
+
+_Have a good one!_
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
